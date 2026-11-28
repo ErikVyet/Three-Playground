@@ -1,5 +1,5 @@
 import { Tune } from "@mui/icons-material";
-import { IconButton, Popover, Stack, Tooltip } from "@mui/material";
+import { Divider, IconButton, Popover, Stack, Tooltip } from "@mui/material";
 import { ICON_SIZE, PRIMARY_TEXT_COLOR } from "../../constants/style";
 import { useContext, useState, type ChangeEvent, type MouseEvent } from "react";
 import { POPOVER_COMMON_PROPS } from "../../constants/props";
@@ -43,6 +43,7 @@ export default function ArchimedeanSpiralControlPanel() {
                     <CustomSlider value={curveSpread} range={CURVE_SPREAD_RANGE} step={0.1} label={"Curve Spread"} onChange={handleCurveSpreadChange}/>
                     <CustomSlider value={spreadX} range={POINT_SPREAD_RANGE} step={0.1} label={"Point Spread X"} onChange={handlePointSpreadXChange}/>
                     <CustomSlider value={spreadZ} range={POINT_SPREAD_RANGE} step={0.1} label={"Point Spread Z"} onChange={handlePointSpreadZChange}/>
+                    <Divider className="border-zinc-600!"/>
                     <Stack className="justify-between items-center" direction={"row"}>
                         <CustomCheckbox checked={axesHelper} label={"Axes"} onChange={handleAxesHelperChange}/>
                         <CustomCheckbox checked={gridHelper} label={"Grid"} onChange={handleGridHelperChange}/>

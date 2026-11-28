@@ -43,3 +43,8 @@ export const INITIAL_DICE_BOUNCINESS = 0.2;
 export const DICE_BOUNCINESS_RANGE = { min: 0, max: 1 };
 export const INITIAL_DICE_FRICTION = 0.9;
 export const DICE_FRICTION_RANGE = { min: 0.1, max: 1 };
+
+/* Model Showcase Scene */
+export const REFLECTION_RESOLUTION_RANGE = { min: 256, max: 2048 };
+export const SHADOW_RESOLUTION_RANGE = { min: 1024, max: 4096 };
+export const MODEL_SEE_THROUGH_OPACITY_RANGE = { min: 0.05, max: 0.5 };

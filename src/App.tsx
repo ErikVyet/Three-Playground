@@ -4,6 +4,7 @@ import IntroductionView from './views/IntroductionView';
 import ArchimedeanSpiralView from './views/ArchimedeanSpiralView';
 import DashBoardView from './views/DashboardView';
 import DiceView from './views/DiceView';
+import ModelShowcaseView from './views/ModelShowcaseView';
 
 export default function App() {
     const browserRouter = createBrowserRouter(
@@ -16,7 +17,8 @@ export default function App() {
                     </Route>
                     <Route path={"others"}>
                         <Route path={"dashboard"} element={<DashBoardView/>}/>
-                        <Route path={"dices"} element={<DiceView/>}/>
+                        <Route path={"dice"} element={<DiceView/>}/>
+                        <Route path={"model-showcase"} element={<ModelShowcaseView/>}/>
                     </Route>
                 </Route>
             </Route>

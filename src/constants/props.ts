@@ -56,7 +56,8 @@ export const CHECKBOX_COMMON_PROPS: CheckboxProps = {
         color: grey[700],
         '&.Mui-checked': {
             color: blue[700]
-        }
+        },
+        paddingY: 0.5
     }
 };
 

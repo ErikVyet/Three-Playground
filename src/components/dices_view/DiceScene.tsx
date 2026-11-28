@@ -100,14 +100,18 @@ export function Dice() {
 export default function DiceScene() {
     const context = useContext(DiceContext);
     if (!context) return null;
-    const { gravityMultiplier, bounciness } = context;
+    const { vrMode, gravityMultiplier, bounciness } = context;
 
     return (
         <Physics gravity={[0, -9.81 * gravityMultiplier, 0]}>
             <RigidBody type={"fixed"} colliders={"hull"} restitution={bounciness} activeCollisionTypes={ActiveCollisionTypes.ALL} key={bounciness} ccd>
                 <mesh position={[0, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
                     <planeGeometry args={[1000, 1000, 64, 64]} />
-                    <MeshReflectorMaterial color={grey[300]} resolution={2048} mixStrength={1.5} metalness={2} roughness={0.85} />
+                    {vrMode ? (
+                        <meshStandardMaterial color={grey[300]} roughness={0.85} />
+                    ) : (
+                        <MeshReflectorMaterial color={grey[300]} resolution={2048} mixStrength={1.5} metalness={2} roughness={0.85} />
+                    )}
                 </mesh>
             </RigidBody>
             <Dice />

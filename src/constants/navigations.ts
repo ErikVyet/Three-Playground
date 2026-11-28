@@ -38,8 +38,13 @@ export const NAVIGATIONS: INavigation[] = [
             },
             {
                 id: "nav-others-2",
-                label: "Dices",
-                path: "/others/dices"
+                label: "Dice",
+                path: "/others/dice"
+            },
+            {
+                id: "nav-others-3",
+                label: "Model Showcase",
+                path: "/others/model-showcase"
             }
         ]
     }

@@ -7,11 +7,21 @@ import { INITIAL_DICE_BOUNCINESS, INITIAL_DICE_FRICTION, INITIAL_DICE_GRAVITY_MU
 import { DiceContext } from "../contexts/DiceContext";
 import { OrbitControls } from "@react-three/drei";
 import DiceControlPanel from "../components/dices_view/DiceControlPanel";
-import { createXRStore, XR } from "@react-three/xr";
+import { createXRStore, XR, XROrigin } from "@react-three/xr";
 import { ALERT_COMMON_PROPS, SNACKBAR_COMMON_PROPS } from "../constants/props";
 import { DICE_INTRODUCTION } from "../constants/paragraphs";
+import VRBackground from "../components/common/VRBackground";
+import { blue } from "@mui/material/colors";
 
-const store = createXRStore({});
+const store = createXRStore({
+    controller: {
+        rayPointer: {
+            rayModel: {
+                color: blue[500]
+            }
+        }
+    }
+});
 
 export default function DiceView() {
     const canvasRef = useRef<HTMLCanvasElement>(null!);
@@ -56,8 +66,10 @@ export default function DiceView() {
                 <Box className="relative size-full">
                     <Canvas className="size-full! bg-zinc-200! outline-2 outline-zinc-700 rounded-lg!" ref={canvasRef} camera={{ position: [0, 12, 15], fov: 75 }} shadows>
                         <XR store={store}>
+                            <XROrigin position={[0, 10, 10]} />
                             <directionalLight position={[0, 5, -10]} lookAt={() => [0, 0, 0]} intensity={4}/>
                             <ambientLight position={[0, 5, 2]} intensity={1}/>
+                            <VRBackground/>
                             {/* <axesHelper args={[4]}/> */}
                             <OrbitControls minDistance={4} maxDistance={30} enabled={!isDragging}/>
                             <DiceScene />

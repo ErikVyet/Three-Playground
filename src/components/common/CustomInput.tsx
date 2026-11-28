@@ -1,11 +1,27 @@
-import { Checkbox, Slider, Stack, Typography } from "@mui/material";
-import { CHECKBOX_COMMON_PROPS, SLIDER_COMMON_PROPS } from "../../constants/props";
+import { Box, Checkbox, OutlinedInput, Slider, Stack, Typography } from "@mui/material";
+import { CHECKBOX_COMMON_PROPS, OUTLINED_INPUT_COMMON_PROPS, SLIDER_COMMON_PROPS } from "../../constants/props";
 import { FONT_FAMILY, PRIMARY_TEXT_COLOR } from "../../constants/style";
 import type { ChangeEvent } from "react";
 
 type CustomInputProps = {
     label?: string,
     disabled?: boolean
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------- */
+
+type CustomOutlinedInputProps = {
+    value: string,
+    onChange?: (event: ChangeEvent<HTMLInputElement>) => void
+}
+
+export function CustomOutlinedInput(props: CustomOutlinedInputProps) {
+
+    return (
+        <Box className="relative w-full p-4">
+            <OutlinedInput className="pr-6!" placeholder={"ESP32 Local IP Address..."} {...props} {...OUTLINED_INPUT_COMMON_PROPS} />
+        </Box>
+    );
 }
 
 /* ------------------------------------------------------------------------------------------------------------------------------- */
