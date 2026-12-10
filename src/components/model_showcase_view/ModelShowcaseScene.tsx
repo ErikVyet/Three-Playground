@@ -37,7 +37,7 @@ function AirConditioner() {
     if (!modelShowcaseContext) return null;
     const { shadows, seeThrough, seeThroughOpacity } = modelShowcaseContext;
 
-    const { nodes, materials } = useGLTF("/models/air-conditioner.glb") as unknown as GLTFAirConditionerResult;
+    const { nodes, materials } = useGLTF("/models/air-conditioner-outdoor-unit.glb") as unknown as GLTFAirConditionerResult;
     
     const coverMaterialsRef = useRef<(MeshStandardMaterial | null)[]>([]);
     const fanRef = useRef<Mesh>(null!);
@@ -222,3 +222,4 @@ export default function ModelShowcaseScene() {
     );
 }
 
+useGLTF.preload("/models/air-conditioner-outdoor-unit.glb");

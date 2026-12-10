@@ -67,3 +67,26 @@ export function CustomCheckbox({ label, checked, onChange }: CustomCheckboxProps
 }
 
 /* ------------------------------------------------------------------------------------------------------------------------------- */
+
+type CustomColorInputProps = {
+    value: string,
+    onChange?: (event: ChangeEvent<HTMLInputElement>) => void
+}
+
+export function CustomColorInput({ value, label, disabled = false, onChange }: CustomColorInputProps & CustomInputProps) {
+    const handleValueChange = (event: ChangeEvent<HTMLInputElement>) => {
+        if (disabled) return;
+        onChange?.(event);
+    }
+
+    return (
+        <Stack className="w-full items-center" direction={"row"} spacing={1}>
+            {label && (
+                <Typography className={`${FONT_FAMILY} ${PRIMARY_TEXT_COLOR} lg:text-sm! xl:text-md! whitespace-nowrap`}>{label}</Typography>
+            )}
+            <OutlinedInput value={value} type={"color"} {...OUTLINED_INPUT_COMMON_PROPS} onChange={handleValueChange}/>
+        </Stack>
+    );
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------- */

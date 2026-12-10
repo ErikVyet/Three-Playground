@@ -48,3 +48,12 @@ export const DICE_FRICTION_RANGE = { min: 0.1, max: 1 };
 export const REFLECTION_RESOLUTION_RANGE = { min: 256, max: 2048 };
 export const SHADOW_RESOLUTION_RANGE = { min: 1024, max: 4096 };
 export const MODEL_SEE_THROUGH_OPACITY_RANGE = { min: 0.05, max: 0.5 };
+
+/* Showroom Scene */
+export const INDOOR_UNIT_SEE_THROUGH_OPACITY_RANGE = { min: 0.1, max: 0.5 };
+export const OUTDOOR_UNIT_SEE_THROUGH_OPACITY_RANGE = { min: 0.1, max: 0.5 };
+
+/* Writing Test Scene */
+export const BRUSH_MOVING_SPEED = 50;
+export const BRUSH_LOWER_SPEED = 15;
+export const BRUSH_LINE_WIDTH_RANGE = { min: 6, max: 20 };
