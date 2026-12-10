@@ -55,6 +55,11 @@ export const NAVIGATIONS: INavigation[] = [
                 id: "nav-others-5",
                 label: "Writing Test",
                 path: "/others/writing-test"
+            },
+            {
+                id: "nav-others-6",
+                label: "Water",
+                path: "/others/water"
             }
         ]
     }

@@ -7,6 +7,7 @@ import DiceView from './views/DiceView';
 import ModelShowcaseView from './views/ModelShowcaseView';
 import ShowroomView from './views/ShowroomView';
 import WritingTestView from './views/WritingTestView';
+import WaterView from './views/WaterView';
 
 export default function App() {
     const browserRouter = createBrowserRouter(
@@ -23,6 +24,7 @@ export default function App() {
                         <Route path={"model-showcase"} element={<ModelShowcaseView/>}/>
                         <Route path={"showroom"} element={<ShowroomView/>}/>
                         <Route path={"writing-test"} element={<WritingTestView/>}/>
+                        <Route path={"water"} element={<WaterView/>}/>
                     </Route>
                 </Route>
             </Route>

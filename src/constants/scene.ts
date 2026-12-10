@@ -5,6 +5,7 @@ export const INITIAL_AXES_SIZE = 3;
 export const AXES_SIZE_RANGE = { min: 2, max: 5 };
 export const INITIAL_GRID_SIZE = 10;
 export const GRID_SIZE_RANGE = { min: 4, max: 12 };
+export const GRAVITY = 9.81;
 
 /* Archimedean Spiral Scene */
 export const INITIAL_POINTS = 2000;
@@ -57,3 +58,8 @@ export const OUTDOOR_UNIT_SEE_THROUGH_OPACITY_RANGE = { min: 0.1, max: 0.5 };
 export const BRUSH_MOVING_SPEED = 50;
 export const BRUSH_LOWER_SPEED = 15;
 export const BRUSH_LINE_WIDTH_RANGE = { min: 6, max: 20 };
+
+/* Water scene */
+// Scales how far points slide horizontally. Plane sine waves with round crests at 0.
+// Higher values pinch crests into peaks and flatten troughs
+export const WATER_STEEPNESS = 0.6;

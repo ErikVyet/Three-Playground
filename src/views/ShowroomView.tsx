@@ -2,9 +2,9 @@ import { Box, Stack, Typography } from "@mui/material";
 import { ShowroomContext } from "../contexts/ShowroomContext";
 import { Canvas } from "@react-three/fiber";
 import { FONT_FAMILY, PRIMARY_TEXT_COLOR } from "../constants/style";
-import ShowroomScene from "../components/showroom/ShowroomScene";
+import ShowroomScene from "../components/showroom_view/ShowroomScene";
 import { useState } from "react";
-import ShowroomControlPanel from "../components/showroom/ShowroomControlPanel";
+import ShowroomControlPanel from "../components/showroom_view/ShowroomControlPanel";
 
 export default function ShowroomView() {
     const [selectedUnit, setSelectedUnit] = useState<null | "indoor" | "outdoor">(null);

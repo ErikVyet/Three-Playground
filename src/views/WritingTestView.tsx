@@ -2,9 +2,9 @@ import { Box, Stack, Typography } from "@mui/material";
 import { FONT_FAMILY, PRIMARY_TEXT_COLOR } from "../constants/style";
 import { Canvas } from "@react-three/fiber";
 import { WritingTestContext } from "../contexts/WritingTestContext";
-import WritingTestScene from "../components/writing_test/WritingTestScene";
+import WritingTestScene from "../components/writing_test_view/WritingTestScene";
 import { useEffect, useState } from "react";
-import WritingTestControlPanel from "../components/writing_test/WritingTestControlPanel";
+import WritingTestControlPanel from "../components/writing_test_view/WritingTestControlPanel";
 import { VerticleProgressBar } from "../components/common/ProgressBar";
 
 export default function WritingTestView() {
